@@ -1,0 +1,912 @@
+[
+  {
+    "sifra": "01-NS",
+    "naziv": "01-NS NOVI SAD I",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 80 08 141"
+  },
+  {
+    "sifra": "04-PO",
+    "naziv": "04-PO POŽAREVAC",
+    "adresa": "Tabačka čaršija 9",
+    "grad": "Požarevac",
+    "telefon": "+381 62 80 08 143"
+  },
+  {
+    "sifra": "06-KS",
+    "naziv": "06-KS KRUŠEVAC",
+    "adresa": "Mirka Tomića 22",
+    "grad": "Kruševac",
+    "telefon": "+381 62 80 08 145"
+  },
+  {
+    "sifra": "07-UE",
+    "naziv": "07-UE UŽICE",
+    "adresa": "Dimitrija Tucovića 97",
+    "grad": "Uzice",
+    "telefon": "+381 62 80 08 146"
+  },
+  {
+    "sifra": "08-BG",
+    "naziv": "08-BG ARENA",
+    "adresa": "Bulevar Arsenija Čarnojevića 97a",
+    "grad": "Belgrade",
+    "telefon": "+381 62 80 08 147"
+  },
+  {
+    "sifra": "09-BP",
+    "naziv": "09-BP BAČKA PALANKA",
+    "adresa": "Kralja Petra I 10",
+    "grad": "Bačka Palanka",
+    "telefon": "+381 62 80 08 149"
+  },
+  {
+    "sifra": "10-PN",
+    "naziv": "10-PN PARAĆIN",
+    "adresa": "Vožda Karađorđa 10",
+    "grad": "Paraćin",
+    "telefon": "+381 62 80 08 153"
+  },
+  {
+    "sifra": "11-VA",
+    "naziv": "11-VA VALJEVO",
+    "adresa": "Čika Ljubina 4-6",
+    "grad": "Valjevo",
+    "telefon": "+381 62 80 08 154"
+  },
+  {
+    "sifra": "13-SO",
+    "naziv": "13-SO SOMBOR",
+    "adresa": "Laze Kostića 3",
+    "grad": "Sombor",
+    "telefon": "+381 62 80 08 156"
+  },
+  {
+    "sifra": "14-NI",
+    "naziv": "14-NI DELTA NIŠ PUMA SHOP",
+    "adresa": "Bulevar Nemanjica 11b",
+    "grad": "Niš",
+    "telefon": "+381 62 25 95 20"
+  },
+  {
+    "sifra": "15-KG",
+    "naziv": "15-KG KRAGUJEVAC",
+    "adresa": "Kragujevačkog oktobra 78",
+    "grad": "Kragujevac",
+    "telefon": "+381 62 80 08 158"
+  },
+  {
+    "sifra": "16-SA",
+    "naziv": "16-SA ŠABAC",
+    "adresa": "Karađorđeva 4",
+    "grad": "Šabac",
+    "telefon": "+381 62 80 08 159"
+  },
+  {
+    "sifra": "17-NS",
+    "naziv": "17-NS NOVI SAD III",
+    "adresa": "Temerinski put 50, TPC Rodić",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 80 08 161"
+  },
+  {
+    "sifra": "18-BG",
+    "naziv": "18-BG DELTA CITY N FASHION",
+    "adresa": "Jurija Gagarina 16",
+    "grad": "Belgrade",
+    "telefon": "+381 62 20 31 95"
+  },
+  {
+    "sifra": "19-NS",
+    "naziv": "19-NS NOVI SAD BIG FASHION",
+    "adresa": "Sentandrejski put",
+    "grad": "Novi Sad",
+    "telefon": "+381 63 86 24 194"
+  },
+  {
+    "sifra": "20-CA",
+    "naziv": "20-CA ČAČAK II",
+    "adresa": "Župana Stracimira 8",
+    "grad": "Čačak",
+    "telefon": "+381 62 80 08 163"
+  },
+  {
+    "sifra": "21-NI",
+    "naziv": "21-NI NIS ADIDAS",
+    "adresa": "Bulevar Nemanjica 11b",
+    "grad": "Niš",
+    "telefon": "+381 62 25 96 13"
+  },
+  {
+    "sifra": "22-NS",
+    "naziv": "22-NS NOVI SAD IV",
+    "adresa": "Trg slobode 4",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 80 08 165"
+  },
+  {
+    "sifra": "24-VS",
+    "naziv": "24-VS VRŠAC",
+    "adresa": "Miloša Obilića bb",
+    "grad": "Vršac",
+    "telefon": "+381 62 80 08 167"
+  },
+  {
+    "sifra": "25-BG",
+    "naziv": "25-BG BW GALERIJA PUMA",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 01 220"
+  },
+  {
+    "sifra": "27-JA",
+    "naziv": "27-JA JAGODINA",
+    "adresa": "Stevana Ivanovića BB",
+    "grad": "Jagodina",
+    "telefon": "+381 62 80 08 131"
+  },
+  {
+    "sifra": "28-SD",
+    "naziv": "28-SD SMEDEREVO",
+    "adresa": "Kralja Petra I 9",
+    "grad": "Smederevo",
+    "telefon": "+381 62 80 08 132"
+  },
+  {
+    "sifra": "29-BG",
+    "naziv": "29-BG DELTA CITY",
+    "adresa": "Jurija Gagarina 16",
+    "grad": "Belgrade",
+    "telefon": "+381 62 80 08 134"
+  },
+  {
+    "sifra": "30-BG",
+    "naziv": "30-BG BW GALERIJA N SELECTION",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 01 375"
+  },
+  {
+    "sifra": "32-NP",
+    "naziv": "32-NP NOVI PAZAR",
+    "adresa": "28.Novembra 50",
+    "grad": "Novi Pazar",
+    "telefon": "+381 62 80 31 404"
+  },
+  {
+    "sifra": "33-BG",
+    "naziv": "33-BG BW GALERIJA N FASHION",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 02 374"
+  },
+  {
+    "sifra": "34-SA",
+    "naziv": "34-SA ŠABAC II",
+    "adresa": "Jovana Cvijića bb",
+    "grad": "Šabac",
+    "telefon": "+381 62 20 48 64"
+  },
+  {
+    "sifra": "35-BG",
+    "naziv": "35-BG BN BOS",
+    "adresa": "Batajnički drum 1",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 934"
+  },
+  {
+    "sifra": "36-BG",
+    "naziv": "36-BG SC USCE, N FASHION",
+    "adresa": "Bulevar Mihajla Pupina 6",
+    "grad": "Belgrade",
+    "telefon": "+381 62 50 42 29"
+  },
+  {
+    "sifra": "37-BG",
+    "naziv": "37-BG BW ADIDAS",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 05 484"
+  },
+  {
+    "sifra": "38-BG",
+    "naziv": "38-BG BW GALERIJA LACOSTE",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 05 833"
+  },
+  {
+    "sifra": "39-SU",
+    "naziv": "39-SU SUBOTICA",
+    "adresa": "Segedinski put 88",
+    "grad": "Subotica",
+    "telefon": "+381 80 08 166"
+  },
+  {
+    "sifra": "40-NI",
+    "naziv": "40-NI DELTA NIŠ N FASHION",
+    "adresa": "Bulevar Nemanjica 11b",
+    "grad": "Niš",
+    "telefon": "+381 62 25 86 53"
+  },
+  {
+    "sifra": "41-BG",
+    "naziv": "41-BG MERCATOR BG",
+    "adresa": "Bulevar Umetnosti 4",
+    "grad": "Belgrade",
+    "telefon": "+381 62 80 08 135"
+  },
+  {
+    "sifra": "42-BG",
+    "naziv": "42-BG KNEZ N FASHION",
+    "adresa": "KNEZ MIHAILOVA 33",
+    "grad": "Belgrade",
+    "telefon": "+381 63 86 22 074"
+  },
+  {
+    "sifra": "44-IN",
+    "naziv": "44-IN INĐIJA",
+    "adresa": "Vojvode Radomira Putnika bb",
+    "grad": "Inđija",
+    "telefon": "+381 63 27 43 37"
+  },
+  {
+    "sifra": "46-KV",
+    "naziv": "46-KV KRALJEVO",
+    "adresa": "Omladinska 13",
+    "grad": "Kraljevo",
+    "telefon": "+381 63 27 45 16"
+  },
+  {
+    "sifra": "47-SM",
+    "naziv": "47-SM SREMSKA MITROVICA",
+    "adresa": "Kralja Petra I 3a",
+    "grad": "Sremska Mitrovica",
+    "telefon": "+381 62 27 45 79"
+  },
+  {
+    "sifra": "49-BG",
+    "naziv": "49-BG IMMO CENTAR BG",
+    "adresa": "Gandijeva 21",
+    "grad": "Belgrade",
+    "telefon": "+381 62 80 08 162"
+  },
+  {
+    "sifra": "50-GM",
+    "naziv": "50-GM GORNJI MILANOVAC",
+    "adresa": "Kneza Aleksandra 2",
+    "grad": "Gornji Milanovac",
+    "telefon": "+381 63 27 57 64"
+  },
+  {
+    "sifra": "52-NI",
+    "naziv": "52-NI DELTA NIŠ N SELECTION",
+    "adresa": "Bulevar Nemanjica 11b",
+    "grad": "Niš",
+    "telefon": "+381 62 23 76 83"
+  },
+  {
+    "sifra": "54-KG",
+    "naziv": "54-KG KRAGUJEVAC III",
+    "adresa": "Bulevar Kraljice Marije 23,TC Plaza",
+    "grad": "Kragujevac",
+    "telefon": "+381 62 80 08 126"
+  },
+  {
+    "sifra": "55-PA",
+    "naziv": "55-PA PANCEVO III",
+    "adresa": "Miloša Obrenovića 12",
+    "grad": "Pančevo",
+    "telefon": "+381 63 27 49 54"
+  },
+  {
+    "sifra": "56-ZA",
+    "naziv": "56-ZA ZAJECAR",
+    "adresa": "Svetozara Markovića 9",
+    "grad": "Zaječar",
+    "telefon": "+381 63 27 61 29"
+  },
+  {
+    "sifra": "58-VR",
+    "naziv": "58-VR VRANJE",
+    "adresa": "Kralja Stefana Prvovenčanog 51",
+    "grad": "Vranje",
+    "telefon": "+381 62 80 08 169"
+  },
+  {
+    "sifra": "59-KV",
+    "naziv": "59-KV KRALJEVO II",
+    "adresa": "Miloša Velikog 3",
+    "grad": "Kraljevo",
+    "telefon": "+381 63 27 64 13"
+  },
+  {
+    "sifra": "61-PA",
+    "naziv": "61-PA PANČEVO IV",
+    "adresa": "Miloša Obrenovića 12",
+    "grad": "Pančevo",
+    "telefon": "+381 60 08 00 993"
+  },
+  {
+    "sifra": "62-NS",
+    "naziv": "62-NS NOVI SAD",
+    "adresa": "Sentandrejski put",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 20 48 15"
+  },
+  {
+    "sifra": "63-NP",
+    "naziv": "63-NP NOVI PAZAR II",
+    "adresa": "28.Novembra 52",
+    "grad": "Novi Pazar",
+    "telefon": "+381 62 80 08 235"
+  },
+  {
+    "sifra": "64-LO",
+    "naziv": "64-LO LOZNICA",
+    "adresa": "Trg Vuka Karadžića bb",
+    "grad": "Loznica",
+    "telefon": "+381 62 80 08 137"
+  },
+  {
+    "sifra": "65-BC",
+    "naziv": "65-BC BEČEJ",
+    "adresa": "Zelena br. 37",
+    "grad": "Bečej",
+    "telefon": "+381 62 40 52 23"
+  },
+  {
+    "sifra": "67-BG",
+    "naziv": "67-BG IBC ZEMUN",
+    "adresa": "Autoput za Novi Sad 124-126",
+    "grad": "Belgrade",
+    "telefon": "+381 62 8008 744"
+  },
+  {
+    "sifra": "68-AR",
+    "naziv": "68-AR ARANĐELOVAC",
+    "adresa": "Knjaza Miloša 140a",
+    "grad": "Aranđelovac",
+    "telefon": "+381 63 276 718"
+  },
+  {
+    "sifra": "69-KG",
+    "naziv": "69-KG KRAGUJEVAC IV",
+    "adresa": "Bulevar Kraljice Marije 23,TC Plaza",
+    "grad": "Kragujevac",
+    "telefon": "+381 62 54 02 66"
+  },
+  {
+    "sifra": "70-BG",
+    "naziv": "70-BG DELTA CITY II",
+    "adresa": "Jurija Gagarina 16",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 829"
+  },
+  {
+    "sifra": "71-BG",
+    "naziv": "71-BG UŠĆE II",
+    "adresa": "Bulevar Mihajla Pupina 6",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 843"
+  },
+  {
+    "sifra": "72-IN",
+    "naziv": "72-IN INĐIJA II",
+    "adresa": "Vojvode Radomira Putnika bb",
+    "grad": "Inđija",
+    "telefon": "+381 60 08 00 832"
+  },
+  {
+    "sifra": "73-NI",
+    "naziv": "73-NI NIŠ V",
+    "adresa": "Bulevara Svetog Cara Konstantina bb",
+    "grad": "Niš",
+    "telefon": "+381 60 08 00 835"
+  },
+  {
+    "sifra": "74-LA",
+    "naziv": "74-LA LAZAREVAC",
+    "adresa": "Železnička BB",
+    "grad": "Lazarevac",
+    "telefon": "+381 60 08 00 862"
+  },
+  {
+    "sifra": "75-VA",
+    "naziv": "75-VA VALJEVO II",
+    "adresa": "Stop Shop, Uzun Mirkova 2g",
+    "grad": "Valjevo",
+    "telefon": "+381 60 08 00 865"
+  },
+  {
+    "sifra": "76-BG",
+    "naziv": "76-BG BORČA",
+    "adresa": "Zrenjaninski put bb",
+    "grad": "Belgrade",
+    "telefon": "+381 63 275 217"
+  },
+  {
+    "sifra": "77-BG",
+    "naziv": "77-BG BIG FASHION",
+    "adresa": "Višnjička 84",
+    "grad": "Belgrade",
+    "telefon": "+381 63 27 45 02"
+  },
+  {
+    "sifra": "78-OB",
+    "naziv": "78-OB OBRENOVAC",
+    "adresa": "Miloša Obrenovića 47",
+    "grad": "Obrenovac",
+    "telefon": "+381 60 08 00 927"
+  },
+  {
+    "sifra": "79-BO",
+    "naziv": "79-BO BOR",
+    "adresa": "Alberta Ajnštajna 4",
+    "grad": "Bor",
+    "telefon": "+381 62 80 08 168"
+  },
+  {
+    "sifra": "80-PO",
+    "naziv": "80-PO POZAREVAC II",
+    "adresa": "Đure Đakovića BB",
+    "grad": "Požarevac",
+    "telefon": "+381 60 08 00 928"
+  },
+  {
+    "sifra": "81-NS",
+    "naziv": "81-NS PROMENADA I - Distante",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": "+381 60 08 00 943"
+  },
+  {
+    "sifra": "82-NS",
+    "naziv": "82-NS PROMENADA II - Lacoste shop",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": "+381 60 08 00 944"
+  },
+  {
+    "sifra": "83-NS",
+    "naziv": "PROMENADA ADIDAS SHOP 8",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": "+381 60 08 00 945"
+  },
+  {
+    "sifra": "84-RU",
+    "naziv": "84-RU RUMA",
+    "adresa": "Glavna 141",
+    "grad": "Ruma",
+    "telefon": "+381 62 80 08 164"
+  },
+  {
+    "sifra": "85-BG",
+    "naziv": "85-BG DELTA ADIDAS",
+    "adresa": "Jurija Gagarina 16",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 952"
+  },
+  {
+    "sifra": "86-BG",
+    "naziv": "86-BG USCE ADIDAS",
+    "adresa": "Bulevar Mihajla Pupina 6",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 948"
+  },
+  {
+    "sifra": "87-LE",
+    "naziv": "87-LE LESKOVAC II",
+    "adresa": "28. marta br. 10",
+    "grad": "Leskovac",
+    "telefon": "+381 60 08 00 977"
+  },
+  {
+    "sifra": "89-BG",
+    "naziv": "89-BG ADA MALL N FASHION",
+    "adresa": "TC Ada Mall, Radnička 9",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 976"
+  },
+  {
+    "sifra": "90-BG",
+    "naziv": "90-BG BIG FASHION II",
+    "adresa": "Višnjička 84",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 981"
+  },
+  {
+    "sifra": "91-LE",
+    "naziv": "91-LE LESKOVAC III",
+    "adresa": "Bul Oslobodjenja BB",
+    "grad": "Leskovac",
+    "telefon": "+381 60 08 00 986"
+  },
+  {
+    "sifra": "92-BG",
+    "naziv": "92-BG RAKOVICA",
+    "adresa": "Patrijarha Dimitrija 14",
+    "grad": "Belgrade",
+    "telefon": "+381 62 80 08 125"
+  },
+  {
+    "sifra": "93-BG",
+    "naziv": "93-BG KNEZ ADIDAS",
+    "adresa": "KNEZ MIHAILOVA 33",
+    "grad": "Belgrade",
+    "telefon": "+381 63 27 62 41"
+  },
+  {
+    "sifra": "94-BG",
+    "naziv": "94-BG KNEZ LACOSTE",
+    "adresa": "KNEZ MIHAILOVA 33",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 839"
+  },
+  {
+    "sifra": "95-BG",
+    "naziv": "95-BG BEO - N SPORT",
+    "adresa": "Vojislava Ilica 141i",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 994"
+  },
+  {
+    "sifra": "96-BG",
+    "naziv": "96-BG BEO - N FASHION",
+    "adresa": "Vojislava Ilica 141i",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 995"
+  },
+  {
+    "sifra": "97-BG",
+    "naziv": "97-BG BEO - N SELECTION",
+    "adresa": "Vojislava Ilica 141i",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 996"
+  },
+  {
+    "sifra": "100OB",
+    "naziv": "100OB OBRENOVAC III",
+    "adresa": "Kralja Aleksandra Prvog 157",
+    "grad": "Obrenovac",
+    "telefon": "+381 62 22 37 02"
+  },
+  {
+    "sifra": "101NS",
+    "naziv": "101NS NOVI SAD BIG N SELECTION",
+    "adresa": "Sentandrejski put",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 226 037"
+  },
+  {
+    "sifra": "102VB",
+    "naziv": "102VB VRNJAČKA BANJA",
+    "adresa": "Vrnjačka 12",
+    "grad": "Vrnjačka Banja",
+    "telefon": "+381 62 22 62 57"
+  },
+  {
+    "sifra": "103BG",
+    "naziv": "103BG BIG FASHION",
+    "adresa": "Višnjička 84",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 984"
+  },
+  {
+    "sifra": "104PI",
+    "naziv": "104PI PIROT",
+    "adresa": "Vojvode Mišića BB",
+    "grad": "Pirot",
+    "telefon": "+381 62 22 57 53"
+  },
+  {
+    "sifra": "105VR",
+    "naziv": "105VR VRANJE II",
+    "adresa": "Kralja Stefana Prvovenčanog 160",
+    "grad": "Vranje",
+    "telefon": "+381 62 61 24 34"
+  },
+  {
+    "sifra": "106KS",
+    "naziv": "106KS KRUŠEVAC II",
+    "adresa": "Vidovdanska 103",
+    "grad": "Kruševac",
+    "telefon": "+381 62 61 19 75"
+  },
+  {
+    "sifra": "107AR",
+    "naziv": "107AR ARANĐELOVAC II",
+    "adresa": "Zanatlijska 112 A",
+    "grad": "Aranđelovac",
+    "telefon": "+381 60 08 00 953"
+  },
+  {
+    "sifra": "108ZL",
+    "naziv": "108ZL ZLATIBOR",
+    "adresa": "Miladina Pećinara 31a",
+    "grad": "Zlatibor",
+    "telefon": "+381 62 20 37 94"
+  },
+  {
+    "sifra": "109KV",
+    "naziv": "109KV KRALJEVO III",
+    "adresa": "Omladinska 1",
+    "grad": "Kraljevo",
+    "telefon": "+381 62 20 38 75"
+  },
+  {
+    "sifra": "110SO",
+    "naziv": "110SO SOMBOR II",
+    "adresa": "Kralja Petra Prvog 20",
+    "grad": "Sombor",
+    "telefon": "+381 62 20 46 03"
+  },
+  {
+    "sifra": "111BG",
+    "naziv": "111BG AVA LACOSTE",
+    "adresa": "Astrid Lindgren 11",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 956"
+  },
+  {
+    "sifra": "112BG",
+    "naziv": "112BG AVA N FASHION",
+    "adresa": "Astrid Lindgren 11",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 957"
+  },
+  {
+    "sifra": "113BG",
+    "naziv": "113BG AVA PUMA",
+    "adresa": "Astrid Lindgren 11",
+    "grad": "Belgrade",
+    "telefon": "+381 60 08 00 985"
+  },
+  {
+    "sifra": "114ML",
+    "naziv": "114ML MLADENOVAC",
+    "adresa": "Braće Badžak br. 2",
+    "grad": "Mladenovac",
+    "telefon": "+381 62 62 16 18"
+  },
+  {
+    "sifra": "115BG",
+    "naziv": "115BG BW GALERIJA KARL LAGERFELD",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 62 62 33 72"
+  },
+  {
+    "sifra": "116BG",
+    "naziv": "116BG BW GALERIJA ELIZABETTA FRANCHI",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 62 62 32 17"
+  },
+  {
+    "sifra": "117BG",
+    "naziv": "117BG TC STADION N FASHION",
+    "adresa": "Zaplanjska 32",
+    "grad": "Belgrade",
+    "telefon": "+381 62 62 32 06"
+  },
+  {
+    "sifra": "118KS",
+    "naziv": "118KS KRUŠEVAC III",
+    "adresa": "Krfska 37",
+    "grad": "Kruševac",
+    "telefon": "+381 62 21 54 98"
+  },
+  {
+    "sifra": "120BG",
+    "naziv": "120BG BW GALERIJA FURLA",
+    "adresa": "Vudroa Vilsona 12",
+    "grad": "Belgrade",
+    "telefon": "+381 62 21 58 31"
+  },
+  {
+    "sifra": "121PZ",
+    "naziv": "121PZ POŽEGA",
+    "adresa": "Vojvode Mišića 50",
+    "grad": "Požega",
+    "telefon": "+381 62 80 08 074"
+  },
+  {
+    "sifra": "122IC",
+    "naziv": "122IC IVANJICA",
+    "adresa": "Milinka Kušića 106/1",
+    "grad": "Ivanjica",
+    "telefon": "+381 62 80 08 075"
+  },
+  {
+    "sifra": "123UE",
+    "naziv": "123UE UŽICE II",
+    "adresa": "Dimitrija Tucovica 44",
+    "grad": "Uzice",
+    "telefon": "+381 62 607 975"
+  },
+  {
+    "sifra": "124SA",
+    "naziv": "124SA ŠABAC III",
+    "adresa": "Maserikova 1",
+    "grad": "Šabac",
+    "telefon": "+381 62 60 82 45"
+  },
+  {
+    "sifra": "125KG",
+    "naziv": "125KG KRAGUJEVAC V",
+    "adresa": "Bulevar Kraljice Marije 23,TC Plaza",
+    "grad": "Kragujevac",
+    "telefon": "+381 62 247 812"
+  },
+  {
+    "sifra": "126ZR",
+    "naziv": "126ZR ZRENJANIN II",
+    "adresa": "BIG, Bagljaš zapad br. 5",
+    "grad": "Zrenjanin",
+    "telefon": "+381 62 80 08 067"
+  },
+  {
+    "sifra": "127ST",
+    "naziv": "127ST STARA PAZOVA",
+    "adresa": "Vojački put 1A",
+    "grad": "Stara Pazova",
+    "telefon": "+381 62 8008 069"
+  },
+  {
+    "sifra": "128NS",
+    "naziv": "128NS NOVI SAD OUTLET",
+    "adresa": "Temerinski put 50, TPC Rodić",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 80 08 161"
+  },
+  {
+    "sifra": "131UB",
+    "naziv": "131UB UB",
+    "adresa": "Stublenica",
+    "grad": "Ub, Serbia",
+    "telefon": "+381 62 204 459"
+  },
+  {
+    "sifra": "132PK",
+    "naziv": "132PK PROKUPLJE",
+    "adresa": "Vuka Karadžića 1",
+    "grad": "Prokuplje",
+    "telefon": "+381 63 275 768"
+  },
+  {
+    "sifra": "133KV",
+    "naziv": "133KV Kraljevo 4",
+    "adresa": "Adranska 111",
+    "grad": "Kraljevo",
+    "telefon": "+381 603 585"
+  },
+  {
+    "sifra": "134BG",
+    "naziv": "134BG Rajiceva IS",
+    "adresa": "Kneza Mihaila 54",
+    "grad": "Belgrade",
+    "telefon": "+381 63 276 283"
+  },
+  {
+    "sifra": "135BG",
+    "naziv": "135BG Rakovica IS",
+    "adresa": "Patrijarha Dimitrija 14",
+    "grad": "Belgrade",
+    "telefon": "+381 60 0800 975"
+  },
+  {
+    "sifra": "136NS",
+    "naziv": "136NS Promenada IS",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 603 582"
+  },
+  {
+    "sifra": "137BG",
+    "naziv": "137BG Stadion IS",
+    "adresa": "Zaplanjska 32",
+    "grad": "Belgrade",
+    "telefon": "+381 63 276 351"
+  },
+  {
+    "sifra": "138SM",
+    "naziv": "138SM Sremska Mitrovica IS",
+    "adresa": "Kralja Petra I 3a",
+    "grad": "Sremska Mitrovica",
+    "telefon": "+381 62 603 579"
+  },
+  {
+    "sifra": "139VR",
+    "naziv": "139VR Vranje IS",
+    "adresa": "Bulevar Nikole Tesle 20",
+    "grad": "Vranje",
+    "telefon": "+381 62 603 578"
+  },
+  {
+    "sifra": "140ZL",
+    "naziv": "140ZL Zlatibor IS",
+    "adresa": "Miladina Pećinara 59b",
+    "grad": "Zlatibor",
+    "telefon": "+381 62 603 576"
+  },
+  {
+    "sifra": "141BG",
+    "naziv": "141BG Merkator IS",
+    "adresa": "Bulevar Umetnosti 4",
+    "grad": "Belgrade",
+    "telefon": "+381 62 603 584"
+  },
+  {
+    "sifra": "142PA",
+    "naziv": "142PA Pancevo IS",
+    "adresa": "Miloša Obrenovića 12",
+    "grad": "Pančevo",
+    "telefon": "+381 62 603 583"
+  },
+  {
+    "sifra": "143KV",
+    "naziv": "143KV Kraljevo IS",
+    "adresa": "Dušana Popovića 39a",
+    "grad": "Kraljevo",
+    "telefon": "+381 62 603 580"
+  },
+  {
+    "sifra": "144NS",
+    "naziv": "144NS Novi Sad BIG IS",
+    "adresa": "Sentandrejski put",
+    "grad": "Novi Sad",
+    "telefon": "+381 62 259 794"
+  },
+  {
+    "sifra": "147NI",
+    "naziv": "147NI Puma Outlet NIS",
+    "adresa": "Bulevar 12. februara 80",
+    "grad": "Niš",
+    "telefon": "+381 62 501 267"
+  },
+  {
+    "sifra": "149CA",
+    "naziv": "149CA Cacak Big",
+    "adresa": "Nikole Tesle 11",
+    "grad": "Čačak",
+    "telefon": "+381 63 276 421"
+  },
+  {
+    "sifra": "150SA",
+    "naziv": "150SA Sabac Fashion Big",
+    "adresa": "Vojvode Janka Stojičevića 11",
+    "grad": "Šabac",
+    "telefon": "+381 62 603 991"
+  },
+  {
+    "sifra": "151SA",
+    "naziv": "151SA Sabac IS",
+    "adresa": "Vojvode Janka Stojičevića 12",
+    "grad": "Šabac",
+    "telefon": "+381 66 849 4964"
+  },
+  {
+    "sifra": "152NS",
+    "naziv": "152NS NS Elizabetta Franchi",
+    "adresa": "TC Promenada, Bulevar oslobođenja 119",
+    "grad": "Novi Sad",
+    "telefon": ""
+  },
+  {
+    "sifra": "004BG",
+    "naziv": "004BG Adidas Outlet AVA",
+    "adresa": "Astrid Lindgren 11",
+    "grad": "Belgrade",
+    "telefon": "+381 63 2764 90"
+  },
+  {
+    "sifra": "003IN",
+    "naziv": "003IN Adidas Outlet INDJIJA",
+    "adresa": "Vojvode Radomira Putnika bb",
+    "grad": "Inđija",
+    "telefon": "+381 62 800 8743"
+  }
+]
